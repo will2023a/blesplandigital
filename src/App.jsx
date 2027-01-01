@@ -150,7 +150,7 @@ function Hero() {
           <h1>Dados claros.<br />Sistemas <span>inteligentes.</span></h1>
           <p className="hero-lead">Transformamos desafios complexos em soluções digitais simples, eficientes e feitas para o crescimento da sua empresa.</p>
           <div className="hero-actions">
-            <a className="button" href="https://wa.me/5548988310636?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20BlessPlan%20Digital%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noreferrer">Vamos conversar <Icon name="arrow" size={19} /></a>
+            <a className="button" href="https://wa.me/554891009739?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20BlessPlan%20Digital%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noreferrer">Vamos conversar <Icon name="arrow" size={19} /></a>
             <a className="text-link" href="#projetos">Conheça nossos projetos <span>↓</span></a>
           </div>
           <div className="hero-trust">
@@ -339,12 +339,12 @@ function Contact() {
           <div className="eyebrow"><span></span> Vamos criar juntos</div>
           <h2>Seu próximo projeto<br />começa com uma <em>conversa.</em></h2>
           <p>Conte o que sua empresa precisa. Nós ajudamos a transformar a ideia em uma solução digital clara e possível.</p>
-          <a className="button button-whatsapp" href="https://wa.me/5548988310636?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20BlessPlan%20Digital%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noreferrer"><Icon name="phone" size={20} /> Chamar no WhatsApp <Icon name="arrow" size={19} /></a>
+          <a className="button button-whatsapp" href="https://wa.me/554891009739?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20BlessPlan%20Digital%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noreferrer"><Icon name="phone" size={20} /> Chamar no WhatsApp <Icon name="arrow" size={19} /></a>
         </div>
         <div className="contact-card">
           <h3>Fale com a BlessPlan</h3>
           <p>Escolha o canal que preferir. Retornaremos assim que possível.</p>
-          <a href="tel:+5548988310636"><span><Icon name="phone" size={21} /></span><div><small>Telefone / WhatsApp</small><strong>(48) 98831-0636</strong></div><Icon name="arrow" size={18} /></a>
+          <a href="tel:+5548991009739"><span><Icon name="phone" size={21} /></span><div><small>Telefone / WhatsApp</small><strong>(48) 99100-9739</strong></div><Icon name="arrow" size={18} /></a>
           <a href="mailto:blesplanDigital@gmail.com"><span><Icon name="mail" size={21} /></span><div><small>E-mail</small><strong>blesplanDigital@gmail.com</strong></div><Icon name="arrow" size={18} /></a>
           <a href="https://www.instagram.com/blessplan_digital/" target="_blank" rel="noreferrer"><span><Icon name="instagram" size={21} /></span><div><small>Instagram</small><strong>@blessplan_digital</strong></div><Icon name="arrow" size={18} /></a>
           <div className="contact-location"><span><Icon name="location" size={21} /></span><div><small>Atendimento</small><strong>Projetos em todo o Brasil</strong></div></div>
@@ -361,7 +361,7 @@ function Footer() {
         <div className="footer-brand"><a className="brand" href="#inicio"><img src="./leao-escudo.svg" alt="" /><span className="brand-copy"><strong>BLESSPLAN</strong><small>DIGITAL</small></span></a><p>Dados, sistemas e automações para empresas que querem evoluir.</p></div>
         <div className="footer-column"><strong>Navegação</strong><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#tecnologias">Tecnologias</a></div>
         <div className="footer-column"><strong>Soluções</strong><a href="#servicos">Business Intelligence</a><a href="#servicos">Desenvolvimento web</a><a href="#servicos">Automação</a><a href="#servicos">Consultoria em TI</a></div>
-        <div className="footer-column"><strong>Contato</strong><a href="tel:+5548988310636">(48) 98831-0636</a><a href="mailto:blesplanDigital@gmail.com">blesplanDigital@gmail.com</a><a href="https://www.instagram.com/blessplan_digital/" target="_blank" rel="noreferrer">Instagram ↗</a></div>
+        <div className="footer-column"><strong>Contato</strong><a href="tel:+5548991009739">(48) 99100-9739</a><a href="mailto:blesplanDigital@gmail.com">blesplanDigital@gmail.com</a><a href="https://www.instagram.com/blessplan_digital/" target="_blank" rel="noreferrer">Instagram ↗</a></div>
       </div>
       <div className="container footer-bottom"><span>© {new Date().getFullYear()} BlessPlan Digital. Todos os direitos reservados.</span><a href="#inicio">Voltar ao topo ↑</a></div>
     </footer>
